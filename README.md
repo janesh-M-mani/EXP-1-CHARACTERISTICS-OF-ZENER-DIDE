@@ -15,6 +15,9 @@ Theory
 Zener diode – The diodes, which are designed to operate in the breakdown region. The other name is avalanche diode. There are two types of breakdown in these diodes, namely avalanche and Zener breakdown. In avalanche breakdown, the conduction in reverse bias is due to avalanche multiplication of charge carriers. In Zener diode, breakdown is due to direct rupture of covalent bonds because of strong electric field. The actual intensity of the electric field strength that produces Zener breakdown voltage determines the breakdown voltage.
 
 Circuit diagram (forward and reverse bias)
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/329626a0-de83-4658-a197-dd9119a26d98" />
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/00a6f401-3146-4b73-b43f-68bd356499eb" />
 
 Procedure / simulation reference
 
@@ -36,7 +39,9 @@ Reverse Bias
 Observation Table
 Forward Bias	Reverse Bias
 Voltage (V)	Current (mA)	Voltage (V)	Current (mA)
-			
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7f051d32-d1f7-4e5f-b721-39a07a43cb40" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7c223ce9-1d5c-4081-be88-9a128d2268c9" />
+	
 			
 			
 			
